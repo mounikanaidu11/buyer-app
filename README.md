@@ -46,8 +46,8 @@ src/app/
 Done:
 - [x] Task 1: Project setup and structure
 - [x] Task 2: Registration and login
+- [x] Task 3: Product listing (search, filter, sort)
 Not done:
-- [ ] Task 3: Product listing (search, filter, sort)
 - [ ] Task 4: Product details
 - [ ] Task 5: Cart
 - [ ] Task 6: Checkout and orders
