@@ -1,41 +1,5 @@
 {
-  "users": [
-    {
-      "email": "mouni@gmail.com",
-      "password": "$2a$10$WsbRxaVgjv35WADKhQzgk.5q32ezzfzGCiMj6G.CG/KstQdVzZo6u",
-      "name": "mouni",
-      "mobile": "7207003341",
-      "id": 1
-    },
-    {
-      "email": "Mounika11@gmail.com",
-      "password": "$2a$10$jno1MtaTYn.X3NWawl3zmuLhUkYT/I1IZO4lzSFv00IXUcua1aCju",
-      "name": "Mouni",
-      "mobile": "7207003341",
-      "id": 2
-    },
-    {
-      "email": "Mounika10@gmail.com",
-      "password": "$2a$10$f64W6s/w1ThvZNGbBN0Kv.IXhzEydDfS4NlXpF02/pyvzuv/CqeYK",
-      "name": "Mouni",
-      "mobile": "6304071175",
-      "id": 3
-    },
-    {
-      "email": "sai@gmail.com",
-      "password": "$2a$10$KHRoaOc/5xXkGMY3Q/ZwwedB5Cxaddi84zCHWO5PQDH5AtJZ5SmNS",
-      "name": "sai",
-      "mobile": "9948422212",
-      "id": 4
-    },
-    {
-      "email": "Kittu11@gmail.com",
-      "password": "$2a$10$4Jx8IQICpsBModyj0LFzMume2UqVSv9ipThVazQ34cMrS/20hRV.m",
-      "name": "Kittu",
-      "mobile": "9658433321",
-      "id": 5
-    }
-  ],
+  "users": [],
   "categories": [
     {
       "id": 1,
@@ -61,7 +25,7 @@
       "description": "Running Shoes - good quality, comfortable and made to last.",
       "price": 436,
       "categoryId": 1,
-      "image": "https://picsum.photos/seed/product1/400/300"
+      "image": "https://images.unsplash.com/photo-1768225286074-9039931bb9d3?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
     },
     {
       "id": 2,
@@ -69,7 +33,7 @@
       "description": "Canvas Sneakers - good quality, comfortable and made to last.",
       "price": 573,
       "categoryId": 1,
-      "image": "https://picsum.photos/seed/product2/400/300"
+      "image": "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
     },
     {
       "id": 3,
@@ -77,7 +41,7 @@
       "description": "Leather Loafers - good quality, comfortable and made to last.",
       "price": 710,
       "categoryId": 1,
-      "image": "https://picsum.photos/seed/product3/400/300"
+      "image": "https://images.unsplash.com/photo-1615979474401-8a6a344de5bd?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
     },
     {
       "id": 4,
@@ -85,7 +49,7 @@
       "description": "Trekking Boots - good quality, comfortable and made to last.",
       "price": 847,
       "categoryId": 1,
-      "image": "https://picsum.photos/seed/product4/400/300"
+      "image": "https://images.unsplash.com/photo-1575987116913-e96e7d490b8a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
     },
     {
       "id": 5,
@@ -93,7 +57,7 @@
       "description": "Sports Sandals - good quality, comfortable and made to last.",
       "price": 984,
       "categoryId": 1,
-      "image": "https://picsum.photos/seed/product5/400/300"
+      "image": "https://images.unsplash.com/photo-1788791069380-048adec54441?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
     },
     {
       "id": 6,
@@ -101,7 +65,7 @@
       "description": "Formal Oxfords - good quality, comfortable and made to last.",
       "price": 1121,
       "categoryId": 1,
-      "image": "https://picsum.photos/seed/product6/400/300"
+      "image": "https://plus.unsplash.com/premium_photo-1673627556491-2114d2480d1f?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
     },
     {
       "id": 7,
@@ -109,7 +73,7 @@
       "description": "Cotton T-Shirt - good quality, comfortable and made to last.",
       "price": 1258,
       "categoryId": 2,
-      "image": "https://picsum.photos/seed/product7/400/300"
+      "image": "https://plus.unsplash.com/premium_photo-1718913931807-4da5b5dd27fa?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
     },
     {
       "id": 8,
@@ -117,7 +81,7 @@
       "description": "Denim Jacket - good quality, comfortable and made to last.",
       "price": 1395,
       "categoryId": 2,
-      "image": "https://picsum.photos/seed/product8/400/300"
+      "image": "https://images.unsplash.com/photo-1543076447-215ad9ba6923?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
     },
     {
       "id": 9,
@@ -125,7 +89,7 @@
       "description": "Slim Fit Jeans - good quality, comfortable and made to last.",
       "price": 1532,
       "categoryId": 2,
-      "image": "https://picsum.photos/seed/product9/400/300"
+      "image": "https://images.unsplash.com/photo-1721637296276-3816701ae7cf?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
     },
     {
       "id": 10,
@@ -133,7 +97,7 @@
       "description": "Hooded Sweatshirt - good quality, comfortable and made to last.",
       "price": 1669,
       "categoryId": 2,
-      "image": "https://picsum.photos/seed/product10/400/300"
+      "image": "https://images.unsplash.com/photo-1581655353466-d5ad6765dd37?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
     },
     {
       "id": 11,
@@ -141,7 +105,7 @@
       "description": "Formal Shirt - good quality, comfortable and made to last.",
       "price": 1806,
       "categoryId": 2,
-      "image": "https://picsum.photos/seed/product11/400/300"
+      "image": "https://images.unsplash.com/photo-1602810316693-3667c854239a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
     },
     {
       "id": 12,
@@ -149,7 +113,7 @@
       "description": "Track Pants - good quality, comfortable and made to last.",
       "price": 1943,
       "categoryId": 2,
-      "image": "https://picsum.photos/seed/product12/400/300"
+      "image": "https://images.unsplash.com/photo-1621573094640-0b2391e9acec?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
     },
     {
       "id": 13,
@@ -157,7 +121,7 @@
       "description": "Leather Belt - good quality, comfortable and made to last.",
       "price": 2080,
       "categoryId": 3,
-      "image": "https://picsum.photos/seed/product13/400/300"
+      "image": "https://images.unsplash.com/photo-1664286074176-5206ee5dc878?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
     },
     {
       "id": 14,
@@ -165,7 +129,7 @@
       "description": "Sports Cap - good quality, comfortable and made to last.",
       "price": 2217,
       "categoryId": 3,
-      "image": "https://picsum.photos/seed/product14/400/300"
+      "image": "https://images.unsplash.com/photo-1521369909029-2afed882baee?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
     },
     {
       "id": 15,
@@ -173,7 +137,7 @@
       "description": "Canvas Backpack - good quality, comfortable and made to last.",
       "price": 2354,
       "categoryId": 3,
-      "image": "https://picsum.photos/seed/product15/400/300"
+      "image": "https://plus.unsplash.com/premium_photo-1723649902661-216596f2ac1a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
     },
     {
       "id": 16,
@@ -181,7 +145,7 @@
       "description": "Analog Watch - good quality, comfortable and made to last.",
       "price": 2491,
       "categoryId": 3,
-      "image": "https://picsum.photos/seed/product16/400/300"
+      "image": "https://plus.unsplash.com/premium_photo-1728759435328-9a5a417edef7?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
     },
     {
       "id": 17,
@@ -189,7 +153,7 @@
       "description": "Sunglasses - good quality, comfortable and made to last.",
       "price": 2628,
       "categoryId": 3,
-      "image": "https://picsum.photos/seed/product17/400/300"
+      "image": "https://images.unsplash.com/photo-1785672021160-29cccd65500d?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
     },
     {
       "id": 18,
@@ -197,7 +161,7 @@
       "description": "Leather Wallet - good quality, comfortable and made to last.",
       "price": 2765,
       "categoryId": 3,
-      "image": "https://picsum.photos/seed/product18/400/300"
+      "image": "https://plus.unsplash.com/premium_photo-1681589453747-53fd893fa420?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
     },
     {
       "id": 19,
@@ -205,7 +169,7 @@
       "description": "Wireless Earbuds - good quality, comfortable and made to last.",
       "price": 2902,
       "categoryId": 4,
-      "image": "https://picsum.photos/seed/product19/400/300"
+      "image": "https://images.unsplash.com/photo-1572569511254-d8f925fe2cbb?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
     },
     {
       "id": 20,
@@ -213,7 +177,7 @@
       "description": "Bluetooth Speaker - good quality, comfortable and made to last.",
       "price": 3039,
       "categoryId": 4,
-      "image": "https://picsum.photos/seed/product20/400/300"
+      "image": "https://images.unsplash.com/photo-1582978571763-2d039e56f0c3?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
     },
     {
       "id": 21,
@@ -221,7 +185,7 @@
       "description": "Power Bank - good quality, comfortable and made to last.",
       "price": 3176,
       "categoryId": 4,
-      "image": "https://picsum.photos/seed/product21/400/300"
+      "image": "https://images.unsplash.com/photo-1760708825913-65a50b3dc39b?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
     },
     {
       "id": 22,
@@ -229,7 +193,7 @@
       "description": "Smart Watch - good quality, comfortable and made to last.",
       "price": 3313,
       "categoryId": 4,
-      "image": "https://picsum.photos/seed/product22/400/300"
+      "image": "https://images.unsplash.com/photo-1632794716789-42d9995fb5b6?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
     },
     {
       "id": 23,
@@ -237,7 +201,7 @@
       "description": "USB-C Charger - good quality, comfortable and made to last.",
       "price": 3450,
       "categoryId": 4,
-      "image": "https://picsum.photos/seed/product23/400/300"
+      "image": "https://images.unsplash.com/photo-1731616103600-3fe7ccdc5a59?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
     },
     {
       "id": 24,
@@ -245,7 +209,7 @@
       "description": "Phone Stand - good quality, comfortable and made to last.",
       "price": 3587,
       "categoryId": 4,
-      "image": "https://picsum.photos/seed/product24/400/300"
+      "image": "https://plus.unsplash.com/premium_photo-1755994149324-e96cef9c74de?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
     }
   ],
   "cart": [],
