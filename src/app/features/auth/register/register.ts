@@ -49,7 +49,7 @@ export class Register {
       next: () =>{
          this.loading.set(false);
           this.success.set(true);
-          setTimeout(() => this.router.navigate(['/products']), 1500);
+          setTimeout(() => this.auth.logout(), 1500);
       }, 
       error: err => {
         this.loading.set(false);

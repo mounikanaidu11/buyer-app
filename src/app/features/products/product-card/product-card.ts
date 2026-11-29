@@ -5,6 +5,7 @@ import { RouterLink } from '@angular/router';
 @Component({
   imports: [RouterLink],
   selector: 'app-product-card',
+  host: { class: 'block' },
   styleUrl: './product-card.scss',
   templateUrl: './product-card.html',
 })
