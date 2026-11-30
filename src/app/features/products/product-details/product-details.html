@@ -35,12 +35,15 @@
           <p class="mt-4 text-gray-700">{{ p.description }}</p>
 
           <div class="mt-6 flex items-center gap-3">
-            <label for="qty" class="text-sm font-medium">Quantity</label>
-            <input id="qty" type="number" min="1" max="10" [formControl]="quantity" class="w-20 rounded border px-3 py-2" />
-          </div>
-          @if (quantity.invalid) {
-            <p class="mt-1 text-sm text-red-600">Enter a quantity between 1 and 10</p>
-          }
+            <span class="text-sm font-medium">Quantity</span>
+            <div class="flex items-center gap-2">
+            <button type="button" (click)="decrease()" [disabled]="quantity.value <= 1"
+                class="h-9 w-9 rounded border disabled:opacity-40" aria-label="Decrease quantity">-</button>
+            <span class="w-8 text-center">{{ quantity.value }}</span>
+            <button type="button" (click)="increase()" [disabled]="quantity.value >= 10"
+            class="h-9 w-9 rounded border disabled:opacity-40" aria-label="Increase quantity">+</button>
+        </div>
+    </div>
 
           <button type="button" (click)="addToCart()" [disabled]="quantity.invalid || adding()"
                   class="mt-4 rounded bg-gray-900 px-5 py-2 text-white disabled:opacity-50">
