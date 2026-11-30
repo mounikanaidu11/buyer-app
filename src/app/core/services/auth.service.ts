@@ -24,7 +24,7 @@ export class AuthService {
   register(data: RegisterRequest): Observable<AuthResponse> {
     return this.http
       .post<AuthResponse>(`${this.api}/register`, data)
-      .pipe(tap(res => this.saveSession(res)));
+    //   .pipe(tap(res => this.saveSession(res)));
   }
 
   login(data: LoginRequest): Observable<AuthResponse> {
