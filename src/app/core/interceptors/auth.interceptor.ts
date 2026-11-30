@@ -1,15 +1,19 @@
 import { HttpErrorResponse, HttpInterceptorFn } from '@angular/common/http';
 import { inject } from '@angular/core';
-import { AuthService } from '../services/auth.service';
 import { Router } from '@angular/router';
 import { catchError, throwError } from 'rxjs';
+import { AuthService } from '../services/auth.service';
+import { ToastService } from '../services/toast.service';
 
 export const authInterceptor: HttpInterceptorFn = (req, next) => {
   const auth = inject(AuthService);
   const router = inject(Router);
-  const token = inject(AuthService).token();
+  const toast = inject(ToastService);
+
+  const token = auth.token();
   const authReq = token
     ? req.clone({ setHeaders: { Authorization: `Bearer ${token}` } }): req;
+
   return next(authReq).pipe(
     catchError((err: HttpErrorResponse) => {
       if (err.status === 401 && token) {
@@ -18,6 +22,8 @@ export const authInterceptor: HttpInterceptorFn = (req, next) => {
         router.navigate(['/auth/login'], {
           queryParams: { reason: 'session-expired', returnUrl }
         });
+      } else if (err.status === 0) {
+        toast.show('Cannot reach the server. Please check your connection and try again.');
       }
       return throwError(() => err);
     })
