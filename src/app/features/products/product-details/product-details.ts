@@ -3,6 +3,9 @@ import { ProductService } from '../../../core/services/product.service';
 import { FormControl, ReactiveFormsModule, Validators } from '@angular/forms';
 import { Spinner } from '../../../shared/components/spinner/spinner';
 import { Category, Product } from '../../../core/models/product.model';
+import { Router } from '@angular/router';
+import { AuthService } from '../../../core/services/auth.service';
+import { CartService } from '../../../core/services/cart.service';
 
 type State = 'loading' | 'ready' | 'notFound' | 'error';
 
@@ -13,7 +16,13 @@ type State = 'loading' | 'ready' | 'notFound' | 'error';
   templateUrl: './product-details.html',
 })
 export class ProductDetails {
-   private api = inject(ProductService);
+  private api = inject(ProductService);
+  private cart = inject(CartService);
+  private auth = inject(AuthService);
+  private router = inject(Router);
+
+  cartMessage = signal('');
+  adding = signal(false);
 
   id = input.required<string>();
 
@@ -46,7 +55,19 @@ export class ProductDetails {
   }
 
   addToCart(): void {
-    if (this.quantity.invalid) return;
-    console.log('add to cart', this.product()?.id, this.quantity.value);
+  const p = this.product();
+  if (!p || this.quantity.invalid) return;
+
+  if (!this.auth.isLoggedIn()) {
+    this.router.navigate(['/auth/login'], { queryParams: { returnUrl: this.router.url } });
+    return;
   }
+
+  this.adding.set(true);
+  this.cartMessage.set('');
+  this.cart.add(p, this.quantity.value).subscribe({
+    next: () => { this.adding.set(false); this.cartMessage.set('Added to cart'); },
+    error: () => { this.adding.set(false); this.cartMessage.set('Could not add to cart. Please try again.'); }
+  });
+}
 }

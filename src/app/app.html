@@ -2,7 +2,7 @@
   <a routerLink="/" class="text-lg font-semibold">Buyer Shop</a>
   <nav class="hidden md:flex items-center gap-2">
     <a routerLink="/products" routerLinkActive="font-medium" class="side-nav-item px-3 py-2">Products</a>
-    <a routerLink="/cart" routerLinkActive="font-medium" class="side-nav-item px-3 py-2">Cart (0)</a>
+    <a routerLink="/cart" routerLinkActive="font-medium" class="side-nav-item px-3 py-2">({{ cart.count() }})</a>
     @if (auth.isLoggedIn()) {
       <button type="button" (click)="auth.logout()" class="side-nav-item px-3 py-2">Logout</button>
     } @else {
@@ -21,7 +21,7 @@
 @if (menuOpen()) {
   <nav class="md:hidden flex flex-col gap-1 p-2 border-b bg-white">
     <a routerLink="/products" (click)="closeMenu()" class="side-nav-item px-3 py-2">Products</a>
-    <a routerLink="/cart" (click)="closeMenu()" class="side-nav-item px-3 py-2">Cart (0)</a>
+    <a routerLink="/cart" (click)="closeMenu()" class="side-nav-item px-3 py-2">({{ cart.count() }})</a>
     @if (auth.isLoggedIn()) {
       <span class="px-3 py-2 text-sm">Hi, {{ auth.currentUser()?.name }}</span>
       <button type="button" (click)="auth.logout(); closeMenu()" class="side-nav-item px-3 py-2 text-left">Logout</button>

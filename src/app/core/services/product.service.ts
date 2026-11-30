@@ -23,6 +23,6 @@ export class ProductService {
     return this.http.get<Category[]>(`${this.api}/categories`);
   }
   getProduct(id: number | string): Observable<Product> {
-  return this.http.get<Product>(`${this.api}/products/${id}`);
+    return this.http.get<Product>(`${this.api}/products/${id}`);
     }
 }
