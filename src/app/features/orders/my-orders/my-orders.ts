@@ -1,9 +1,12 @@
 import { Component, inject, signal } from '@angular/core';
 import { OrderService } from '../../../core/services/order.service';
 import { Order } from '../../../core/models/order.model';
+import { Spinner } from '../../../shared/components/spinner/spinner';
+import { EmptyState } from '../../../shared/components/empty-state/empty-state';
+import { DatePipe } from '@angular/common';
 
 @Component({
-  imports: [],
+  imports: [Spinner, EmptyState,DatePipe],
   selector: 'app-my-orders',
   styleUrl: './my-orders.scss',
   templateUrl: './my-orders.html',

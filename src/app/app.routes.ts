@@ -14,6 +14,18 @@ export const routes: Routes = [
   path: 'cart',
   loadComponent: () => import('./features/cart/cart/cart').then(m => m.Cart)
     },
+    {
+  path: 'checkout',
+  loadComponent: () => import('./features/orders/checkout/checkout').then(m => m.Checkout)
+},
+{
+  path: 'orders/success/:id',
+  loadComponent: () => import('./features/orders/order-success/order-success').then(m => m.OrderSuccess)
+},
+{
+  path: 'orders',
+  loadComponent: () => import('./features/orders/my-orders/my-orders').then(m => m.MyOrders)
+},
   {
     path: 'auth',
     loadChildren: () => import('./features/auth/auth.routes').then(m => m.AUTH_ROUTES)
