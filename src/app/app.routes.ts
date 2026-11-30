@@ -10,6 +10,10 @@ export const routes: Routes = [
   path: 'products/:id',
   loadComponent: () => import('./features/products/product-details/product-details').then(m => m.ProductDetails)
     },
+    {
+  path: 'cart',
+  loadComponent: () => import('./features/cart/cart/cart').then(m => m.Cart)
+    },
   {
     path: 'auth',
     loadChildren: () => import('./features/auth/auth.routes').then(m => m.AUTH_ROUTES)

@@ -1,0 +1,44 @@
+<h1 class="mb-4 text-2xl font-semibold">Your cart</h1>
+
+@if (cart.loading()) {
+  <app-spinner />
+} @else if (cart.error()) {
+  <p class="py-10 text-center text-red-600">{{ cart.error() }}</p>
+} @else if (cart.items().length === 0) {
+  <app-empty-state message="Your cart is empty" />
+  <div class="text-center">
+    <a routerLink="/products" class="rounded bg-gray-900 px-4 py-2 text-white">Continue shopping</a>
+  </div>
+} @else {
+  @if (actionError()) {
+    <p class="mb-3 text-sm text-red-600">{{ actionError() }}</p>
+  }
+
+  <div class="flex flex-col gap-3">
+    @for (item of cart.items(); track item.id) {
+      <div class="flex items-center gap-3 rounded-xl border border-gray-200 bg-white p-3">
+        <img [src]="item.image" [alt]="item.name" class="h-20 w-20 rounded object-cover" />
+
+        <div class="flex-1">
+          <p class="font-medium">{{ item.name }}</p>
+          <p class="text-sm text-gray-600">₹{{ item.price }}</p>
+          <div class="mt-2 flex items-center gap-2">
+            <button type="button" (click)="decrease(item)" class="h-8 w-8 rounded border" aria-label="Decrease quantity">-</button>
+            <span>{{ item.quantity }}</span>
+            <button type="button" (click)="increase(item)" class="h-8 w-8 rounded border" aria-label="Increase quantity">+</button>
+          </div>
+        </div>
+
+        <div class="text-right">
+          <p class="font-medium">₹{{ item.price * item.quantity }}</p>
+          <button type="button" (click)="remove(item)" class="mt-2 text-sm text-red-600 underline">Remove</button>
+        </div>
+      </div>
+    }
+  </div>
+
+  <div class="mt-6 flex items-center justify-between rounded-xl bg-gray-100 p-4">
+    <span class="text-lg font-semibold">Total: ₹{{ cart.total() }}</span>
+    <a routerLink="/checkout" class="rounded bg-gray-900 px-4 py-2 text-white">Checkout</a>
+  </div>
+}
