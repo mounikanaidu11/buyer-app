@@ -48,8 +48,8 @@ Done:
 - [x] Task 2: Registration and login
 - [x] Task 3: Product listing (search, filter, sort)
 - [x] Task 4: Product details
+- [x] Task 5: Cart
 Not done:
-- [ ] Task 5: Cart
 - [ ] Task 6: Checkout and orders
 - [ ] Task 7: Guards and interceptor
 - [ ] Task 8: Error handling, loading, responsive design
