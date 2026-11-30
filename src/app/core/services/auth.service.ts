@@ -33,13 +33,17 @@ export class AuthService {
       .pipe(tap(res => this.saveSession(res)));
   }
 
-  logout(): void {
-    localStorage.removeItem(TOKEN_KEY);
-    localStorage.removeItem(USER_KEY);
-    this._token.set(null);
-    this._user.set(null);
+  clearSession(): void {
+  localStorage.removeItem(TOKEN_KEY);
+  localStorage.removeItem(USER_KEY);
+  this._token.set(null);
+  this._user.set(null);
+}
+
+    logout(): void {
+    this.clearSession();
     this.router.navigate(['/auth/login']);
-  }
+}
 
   private saveSession(res: AuthResponse): void {
     localStorage.setItem(TOKEN_KEY, res.accessToken);
