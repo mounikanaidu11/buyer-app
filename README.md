@@ -49,7 +49,7 @@ Done:
 - [x] Task 3: Product listing (search, filter, sort)
 - [x] Task 4: Product details
 - [x] Task 5: Cart
+- [x] Task 6: Checkout and orders
 Not done:
-- [ ] Task 6: Checkout and orders
 - [ ] Task 7: Guards and interceptor
 - [ ] Task 8: Error handling, loading, responsive design
