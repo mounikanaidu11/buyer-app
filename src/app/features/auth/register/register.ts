@@ -46,11 +46,13 @@ export class Register {
 
     this.loading.set(true);
     this.auth.register(data).subscribe({
-      next: () =>{
-         this.loading.set(false);
-          this.success.set(true);
-          setTimeout(() => this.auth.logout(), 1500);
-      }, 
+     next: () => {
+      this.loading.set(false);
+      this.success.set(true);
+      setTimeout(() => {
+        this.router.navigateByUrl('/auth/login').then(ok => console.log('go to login:', ok));
+      }, 1500);
+    },
       error: err => {
         this.loading.set(false);
         this.serverError.set(
