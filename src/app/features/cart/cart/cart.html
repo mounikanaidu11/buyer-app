@@ -2,9 +2,13 @@
 
 @if (cart.loading()) {
   <app-spinner />
-} @else if (cart.error()) {
-  <p class="py-10 text-center text-red-600">{{ cart.error() }}</p>
-} @else if (cart.items().length === 0) {
+  } @else if (cart.error()) {
+  <div class="py-10 text-center">
+    <p class="text-red-600">{{ cart.error() }}</p>
+    <button type="button" (click)="reload()" class="mt-3 rounded bg-gray-900 px-4 py-2 text-white">Retry</button>
+  </div>
+}
+ @else if (cart.items().length === 0) {
   <app-empty-state message="Your cart is empty" />
   <div class="text-center">
     <a routerLink="/products" class="rounded bg-gray-900 px-4 py-2 text-white">Continue shopping</a>
