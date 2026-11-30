@@ -50,7 +50,7 @@ export class Register {
       this.loading.set(false);
       this.success.set(true);
       setTimeout(() => {
-        this.router.navigateByUrl('/auth/login').then(ok => console.log('go to login:', ok));
+        this.router.navigateByUrl('/auth/login');
       }, 1500);
     },
       error: err => {
