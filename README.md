@@ -50,6 +50,8 @@ Done:
 - [x] Task 4: Product details
 - [x] Task 5: Cart
 - [x] Task 6: Checkout and orders
+- [x] Task 7: Guards and 
+interceptor
+- [x] Task 8: Error handling, loading, responsive design
 Not done:
-- [ ] Task 7: Guards and interceptor
-- [ ] Task 8: Error handling, loading, responsive design
+

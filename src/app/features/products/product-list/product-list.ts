@@ -49,13 +49,9 @@ export class ProductList {
       .pipe(
         tap(() => { this.loading.set(true); this.error.set(''); }),
         switchMap(([q, categoryId, i]) =>
-          this.api.getProducts({
-            q,
-            categoryId,
-            sort: this.sortOptions[i].sort,
-            order: this.sortOptions[i].order
-          }).pipe(
-            catchError(() => {
+          this.api.getProducts({q,categoryId,sort: this.sortOptions[i].sort,order: this.sortOptions[i].order})
+          .pipe(
+              catchError(() => {
               this.error.set('Could not load products. Please try again.');
               return of([] as Product[]);
             })

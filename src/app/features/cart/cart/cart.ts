@@ -4,9 +4,11 @@ import { CartItem } from '../../../core/models/cart.model';
 import { Observable } from 'rxjs';
 import { Spinner } from '../../../shared/components/spinner/spinner';
 import { EmptyState } from '../../../shared/components/empty-state/empty-state';
+import { AuthService } from '../../../core/services/auth.service';
+import { RouterLink } from '@angular/router';
 
 @Component({
-  imports: [Spinner, EmptyState],
+  imports: [Spinner, EmptyState,RouterLink],
   selector: 'app-cart',
   styleUrl: './cart.scss',
   templateUrl: './cart.html',
@@ -14,6 +16,7 @@ import { EmptyState } from '../../../shared/components/empty-state/empty-state';
 export class Cart {
    cart = inject(CartService);
   actionError = signal('');
+  private auth = inject(AuthService);
 
   increase(item: CartItem) { this.run(this.cart.increase(item)); }
   decrease(item: CartItem) { this.run(this.cart.decrease(item)); }
@@ -25,4 +28,8 @@ export class Cart {
       error: () => this.actionError.set('Could not update your cart. Please try again.')
     });
   }
+  reload(): void {
+  const user = this.auth.currentUser();
+  if (user) this.cart.load(user.id);
+}
 }
