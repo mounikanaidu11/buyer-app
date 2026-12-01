@@ -2,7 +2,7 @@
   <a routerLink="/" class="text-lg font-semibold">Buyer Shop</a>
   <nav class="hidden md:flex items-center gap-2">
     <a routerLink="/products" routerLinkActive="font-medium" class="side-nav-item px-3 py-2">Products</a>
-    <a routerLink="/cart" routerLinkActive="font-medium" class="side-nav-item px-3 py-2">cart ({{ cart.count() }})</a>
+    <a routerLink="/cart" routerLinkActive="font-medium" class="side-nav-item px-3 py-2">Cart ({{ cart.count() }})</a>
     @if (auth.isLoggedIn()) {
       <a routerLink="/wishlist" class="side-nav-item px-3 py-2">Wishlist</a>
       <a routerLink="/orders" routerLinkActive="font-medium" class="side-nav-item px-3 py-2">Orders</a>
@@ -23,7 +23,7 @@
 @if (menuOpen()) {
   <nav class="md:hidden flex flex-col gap-1 p-2 border-b bg-white">
     <a routerLink="/products" (click)="closeMenu()" class="side-nav-item px-3 py-2">Products</a>
-    <a routerLink="/cart" (click)="closeMenu()" class="side-nav-item px-3 py-2"> cart ({{ cart.count() }})</a>
+    <a routerLink="/cart" (click)="closeMenu()" class="side-nav-item px-3 py-2"> Cart ({{ cart.count() }})</a>
     @if (auth.isLoggedIn()) {
       <a routerLink="/wishlist" class="side-nav-item px-3 py-2">Wishlist</a>
       <a routerLink="/orders" (click)="closeMenu()" class="side-nav-item px-3 py-2">Orders</a>
