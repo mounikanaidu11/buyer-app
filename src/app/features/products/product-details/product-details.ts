@@ -44,13 +44,7 @@ decrease(): void {
   constructor() {
     effect(() => this.load(this.id()));
   }
-  increase(): void {
-  if (this.quantity.value < 10) this.quantity.setValue(this.quantity.value + 1);
-  }
-
-  decrease(): void {
-  if (this.quantity.value > 1) this.quantity.setValue(this.quantity.value - 1);
-  }
+  
 
   load(id: string): void {
     this.state.set('loading');

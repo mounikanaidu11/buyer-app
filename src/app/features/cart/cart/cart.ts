@@ -6,6 +6,7 @@ import { Spinner } from '../../../shared/components/spinner/spinner';
 import { EmptyState } from '../../../shared/components/empty-state/empty-state';
 import { ConfirmService } from '../../../core/services/confirm.service';
 import { RouterLink } from '@angular/router';
+import { AuthService } from '../../../core/services/auth.service';
 
 @Component({
   imports: [Spinner, EmptyState,RouterLink],
@@ -17,6 +18,7 @@ export class Cart {
   cart = inject(CartService);
   actionError = signal('');
  private confirm = inject(ConfirmService);
+ private auth = inject(AuthService);
 
   increase(item: CartItem) { this.run(this.cart.increase(item)); }
   decrease(item: CartItem) { this.run(this.cart.decrease(item)); }
