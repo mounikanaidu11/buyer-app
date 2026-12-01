@@ -5,9 +5,10 @@ import { Observable } from 'rxjs';
 import { Spinner } from '../../../shared/components/spinner/spinner';
 import { EmptyState } from '../../../shared/components/empty-state/empty-state';
 import { ConfirmService } from '../../../core/services/confirm.service';
+import { RouterLink } from '@angular/router';
 
 @Component({
-  imports: [Spinner, EmptyState],
+  imports: [Spinner, EmptyState,RouterLink],
   selector: 'app-cart',
   styleUrl: './cart.scss',
   templateUrl: './cart.html',
