@@ -1,0 +1,15 @@
+@if (confirm.options(); as o) {
+  <div class="fixed inset-0 z-50 flex items-center justify-center bg-black/40 p-4"
+       (click)="confirm.answer(false)">
+    <div class="w-full max-w-sm rounded-xl bg-white p-5 shadow-lg" (click)="$event.stopPropagation()">
+      <h2 class="text-lg font-semibold">{{ o.title }}</h2>
+      <p class="mt-2 text-sm text-gray-700">{{ o.message }}</p>
+      <div class="mt-5 flex justify-end gap-2">
+        <button type="button" (click)="confirm.answer(false)" class="rounded border px-4 py-2 text-sm">No</button>
+        <button type="button" (click)="confirm.answer(true)" class="rounded bg-red-600 px-4 py-2 text-sm text-white">
+          {{ o.confirmText ?? 'Yes' }}
+        </button>
+      </div>
+    </div>
+  </div>
+}

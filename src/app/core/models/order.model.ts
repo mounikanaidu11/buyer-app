@@ -1,5 +1,5 @@
 import { CartItem } from './cart.model';
-
+export type OrderStatus = 'placed' | 'cancelled';
 export interface Address {
   fullName: string;
   phone: string;
@@ -23,6 +23,7 @@ export interface Order {
   total: number;
   address: Address;
   createdAt: string;
+  status?: OrderStatus;
 }
 
 export type NewOrder = Omit<Order, 'id'>;

@@ -48,4 +48,7 @@ export class OrderService {
       params: { userId, _sort: 'createdAt', _order: 'desc' }
     });
   }
+  cancelOrder(id: number): Observable<Order> {
+  return this.http.patch<Order>(`${this.api}/${id}`, { status: 'cancelled' });
+}
 }

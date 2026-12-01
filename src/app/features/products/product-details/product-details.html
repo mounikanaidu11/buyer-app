@@ -34,18 +34,18 @@
           <p class="mt-2 text-xl">₹{{ p.price }}</p>
           <p class="mt-4 text-gray-700">{{ p.description }}</p>
 
-          <div class="mt-6 flex items-center gap-3">
+                    <div class="mt-6 flex items-center gap-3">
             <span class="text-sm font-medium">Quantity</span>
             <div class="flex items-center gap-2">
-            <button type="button" (click)="decrease()" [disabled]="quantity.value <= 1"
-                class="h-9 w-9 rounded border disabled:opacity-40" aria-label="Decrease quantity">-</button>
-            <span class="w-8 text-center">{{ quantity.value }}</span>
-            <button type="button" (click)="increase()" [disabled]="quantity.value >= 10"
-            class="h-9 w-9 rounded border disabled:opacity-40" aria-label="Increase quantity">+</button>
-        </div>
-    </div>
+              <button type="button" (click)="decrease()" [disabled]="qty() <= 1"
+                      class="h-9 w-9 rounded border disabled:opacity-40" aria-label="Decrease quantity">-</button>
+              <span class="w-8 text-center">{{ qty() }}</span>
+              <button type="button" (click)="increase()" [disabled]="qty() >= 10"
+                      class="h-9 w-9 rounded border disabled:opacity-40" aria-label="Increase quantity">+</button>
+            </div>
+          </div>
 
-          <button type="button" (click)="addToCart()" [disabled]="quantity.invalid || adding()"
+          <button type="button" (click)="addToCart()" [disabled]="adding()"
                   class="mt-4 rounded bg-gray-900 px-5 py-2 text-white disabled:opacity-50">
                   {{ adding() ? 'Adding...' : 'Add to Cart' }}
           </button>

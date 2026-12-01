@@ -31,10 +31,15 @@ export class ProductDetails {
   product = signal<Product | null>(null);
   categoryName = signal('');
 
-  quantity = new FormControl(1, {
-    nonNullable: true,
-    validators: [Validators.required, Validators.min(1), Validators.max(10)]
-  });
+  qty = signal(1);
+
+increase(): void {
+  if (this.qty() < 10) this.qty.update(v => v + 1);
+}
+
+decrease(): void {
+  if (this.qty() > 1) this.qty.update(v => v - 1);
+}
 
   constructor() {
     effect(() => this.load(this.id()));
@@ -64,7 +69,7 @@ export class ProductDetails {
 
   addToCart(): void {
   const p = this.product();
-  if (!p || this.quantity.invalid) return;
+  if (!p) return;
 
   if (!this.auth.isLoggedIn()) {
     this.router.navigate(['/auth/login'], { queryParams: { returnUrl: this.router.url } });
@@ -73,9 +78,16 @@ export class ProductDetails {
 
   this.adding.set(true);
   this.cartMessage.set('');
-  this.cart.add(p, this.quantity.value).subscribe({
-    next: () => { this.adding.set(false); this.cartMessage.set('Added to cart'); },
-    error: () => { this.adding.set(false); this.cartMessage.set('Could not add to cart. Please try again.'); }
+  this.cart.add(p, this.qty()).subscribe({
+    next: () => {
+      this.adding.set(false);
+      this.cartMessage.set('Added to cart');
+      this.qty.set(1);
+    },
+    error: () => {
+      this.adding.set(false);
+      this.cartMessage.set('Could not add to cart. Please try again.');
+    }
   });
 }
 }

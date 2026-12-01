@@ -34,4 +34,11 @@
       <app-product-card [product]="p" />
     }
   </div>
+  <div class="mt-6 flex items-center justify-center gap-3">
+  <button type="button" (click)="goTo(page() - 1)" [disabled]="page() <= 1"
+          class="rounded border px-3 py-1.5 text-sm disabled:opacity-40">Previous</button>
+  <span class="text-sm">Page {{ page() }} of {{ totalPages() }}</span>
+  <button type="button" (click)="goTo(page() + 1)" [disabled]="page() >= totalPages()"
+          class="rounded border px-3 py-1.5 text-sm disabled:opacity-40">Next</button>
+</div>
 }
