@@ -7,6 +7,7 @@ import { Router, RouterLink } from '@angular/router';
 import { AuthService } from '../../../core/services/auth.service';
 import { CartService } from '../../../core/services/cart.service';
 
+
 type State = 'loading' | 'ready' | 'notFound' | 'error';
 
 @Component({
@@ -42,6 +43,13 @@ decrease(): void {
 
   constructor() {
     effect(() => this.load(this.id()));
+  }
+  increase(): void {
+  if (this.quantity.value < 10) this.quantity.setValue(this.quantity.value + 1);
+  }
+
+  decrease(): void {
+  if (this.quantity.value > 1) this.quantity.setValue(this.quantity.value - 1);
   }
 
   load(id: string): void {

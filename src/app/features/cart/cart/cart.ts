@@ -35,4 +35,8 @@ export class Cart {
       error: () => this.actionError.set('Could not update your cart. Please try again.')
     });
   }
+  reload(): void {
+  const user = this.auth.currentUser();
+  if (user) this.cart.load(user.id);
+}
 }
