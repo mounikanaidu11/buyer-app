@@ -3,14 +3,15 @@ import { ProductService } from '../../../core/services/product.service';
 import { FormControl, ReactiveFormsModule, Validators } from '@angular/forms';
 import { Spinner } from '../../../shared/components/spinner/spinner';
 import { Category, Product } from '../../../core/models/product.model';
-import { Router } from '@angular/router';
+import { Router, RouterLink } from '@angular/router';
 import { AuthService } from '../../../core/services/auth.service';
 import { CartService } from '../../../core/services/cart.service';
+
 
 type State = 'loading' | 'ready' | 'notFound' | 'error';
 
 @Component({
-  imports: [ ReactiveFormsModule, Spinner],
+  imports: [ ReactiveFormsModule, Spinner,RouterLink],
   selector: 'app-product-details',
   styleUrl: './product-details.scss',
   templateUrl: './product-details.html',
