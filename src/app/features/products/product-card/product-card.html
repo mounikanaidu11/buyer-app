@@ -1,8 +1,22 @@
-<a [routerLink]="['/products', product().id]"
-   class="block w-full overflow-hidden rounded-xl border border-gray-200 bg-white hover:shadow-md">
-  <img [src]="product().image" [alt]="product().name" class="h-44 w-full object-cover" />
-  <div class="p-3">
+<div class="flex h-full flex-col overflow-hidden rounded-xl border border-gray-200 bg-white hover:shadow-md">
+  <div class="relative">
+    <img [src]="product().image" [alt]="product().name" class="h-44 w-full object-cover" />
+    <button type="button" (click)="toggleWish($event)"
+            class="absolute right-2 top-2 rounded-full bg-white px-2 py-1 text-lg shadow"
+            [attr.aria-label]="wishlist.isFavourite(product().id) ? 'Remove from wishlist' : 'Add to wishlist'">
+      {{ wishlist.isFavourite(product().id) ? '♥' : '♡' }}
+    </button>
+  </div>
+
+  <div class="flex flex-1 flex-col p-3">
     <h3 class="font-medium">{{ product().name }}</h3>
     <p class="mt-1 text-gray-700">₹{{ product().price }}</p>
+
+    <div class="mt-auto flex justify-end pt-3">
+      <a [routerLink]="['/products', product().id]"
+         class="rounded bg-gray-900 px-3 py-1.5 text-sm text-white">
+        View details
+      </a>
+    </div>
   </div>
-</a>
+</div>

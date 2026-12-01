@@ -1,0 +1,24 @@
+<h1 class="mb-4 text-2xl font-semibold">My wishlist</h1>
+
+@if (wishlist.loading()) {
+  <app-spinner />
+} @else if (wishlist.items().length === 0) {
+  <app-empty-state message="Your wishlist is empty" />
+  <div class="text-center">
+    <a routerLink="/products" class="rounded bg-gray-900 px-4 py-2 text-white">Browse products</a>
+  </div>
+} @else {
+  <div class="flex flex-col gap-3">
+    @for (i of wishlist.items(); track i.id) {
+      <div class="flex items-center gap-3 rounded-xl border border-gray-200 bg-white p-3">
+        <img [src]="i.image" [alt]="i.name" class="h-16 w-16 rounded object-cover" />
+        <div class="flex-1">
+          <p class="font-medium">{{ i.name }}</p>
+          <p class="text-sm text-gray-600">₹{{ i.price }}</p>
+        </div>
+        <a [routerLink]="['/products', i.productId]" class="rounded bg-gray-900 px-3 py-1.5 text-sm text-white">View details</a>
+        <button type="button" (click)="remove(i)" class="text-sm text-red-600 underline">Remove</button>
+      </div>
+    }
+  </div>
+}
