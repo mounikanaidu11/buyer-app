@@ -9,8 +9,9 @@ import { passwordsMatch } from '../../../shared/validators/passwords-match.valid
 import { FieldError } from '../../../shared/components/field-error/field-error';
 import { PasswordInput } from '../../../shared/components/password-input/password-input';
 
+
 @Component({
-  imports: [ReactiveFormsModule, FieldError,RouterLink,PasswordInput],
+  imports: [ReactiveFormsModule, FieldError, RouterLink, PasswordInput],
   selector: 'app-register',
   styleUrl: './register.scss',
   templateUrl: './register.html',

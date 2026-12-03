@@ -1,0 +1,6 @@
+<div class="flex flex-col items-center gap-2">
+  <div #host></div>
+  @if (error()) {
+    <p class="text-center text-sm text-red-600">{{ error() }}</p>
+  }
+</div>
