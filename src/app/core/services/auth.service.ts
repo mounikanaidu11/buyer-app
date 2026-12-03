@@ -1,7 +1,7 @@
 import { Injectable, computed, inject, signal } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { Router } from '@angular/router';
-import { Observable, tap } from 'rxjs';
+import { Observable, switchMap, tap } from 'rxjs';
 import { environment } from '../../../environments/environment';
 import { AuthResponse, LoginRequest, RegisterRequest, User } from '../models/user.model';
 
@@ -32,6 +32,26 @@ export class AuthService {
       .post<AuthResponse>(`${this.api}/login`, data)
       .pipe(tap(res => this.saveSession(res)));
   }
+  loginWithGoogle(credential: string): Observable<AuthResponse> {
+    const profile = this.decodeJwt(credential);
+    const password = `G!${profile.sub}aA1`;
+
+    return this.http
+      .get<User[]>(`${this.api}/users`, { params: { email: profile.email } })
+      .pipe(
+        switchMap(users =>
+          users.length
+            ? this.login({ email: profile.email, password })
+            : this.http
+                .post<AuthResponse>(`${this.api}/register`, {
+                  name: profile.name,
+                  email: profile.email,
+                  password
+                })
+                .pipe(tap(res => this.saveSession(res)))
+        )
+      );
+  }
 
   clearSession(): void {
   localStorage.removeItem(TOKEN_KEY);
@@ -50,6 +70,16 @@ export class AuthService {
     localStorage.setItem(USER_KEY, JSON.stringify(res.user));
     this._token.set(res.accessToken);
     this._user.set(res.user);
+  }
+   private decodeJwt(token: string): { sub: string; email: string; name: string } {
+    const base64 = token.split('.')[1].replace(/-/g, '+').replace(/_/g, '/');
+    const json = decodeURIComponent(
+      atob(base64)
+        .split('')
+        .map(c => '%' + ('00' + c.charCodeAt(0).toString(16)).slice(-2))
+        .join('')
+    );
+    return JSON.parse(json);
   }
 
   private readUser(): User | null {

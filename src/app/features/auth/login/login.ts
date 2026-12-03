@@ -4,9 +4,10 @@ import { AuthService } from '../../../core/services/auth.service';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { FieldError } from '../../../shared/components/field-error/field-error';
 import { PasswordInput } from '../../../shared/components/password-input/password-input';
+import { GoogleButton } from '../../../shared/components/google-button/google-button';
 
 @Component({
-  imports: [ReactiveFormsModule,RouterLink,FieldError,PasswordInput],
+  imports: [ReactiveFormsModule, RouterLink, FieldError, PasswordInput, GoogleButton],
   selector: 'app-login',
   styleUrl: './login.scss',
   templateUrl: './login.html',

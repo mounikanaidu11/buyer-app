@@ -28,7 +28,12 @@
       <button type="submit" [disabled]="loading()" class="rounded bg-gray-900 px-4 py-2 text-white disabled:opacity-50">
         {{ loading() ? 'Logging in...' : 'Login' }}
       </button>
-
+      <div class="flex items-center gap-3">
+        <span class="h-px flex-1 bg-gray-300"></span>
+        <span class="text-xs text-gray-500">or</span>
+        <span class="h-px flex-1 bg-gray-300"></span>
+      </div>
+      <app-google-button />
       <p class="text-center text-sm">New here? <a routerLink="/auth/register" class="underline">Create an account</a></p>
     </form>
   </div>

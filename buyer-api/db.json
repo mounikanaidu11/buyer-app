@@ -1,5 +1,62 @@
 {
-  "users": [],
+  "users": [
+    {
+      "email": "ramya@gmail.com",
+      "password": "$2a$10$iRpC3xai7kVAtby1WtJu3.wddOdQazbRYFjGUvW/OLh50WyECCMIG",
+      "name": "ramya",
+      "mobile": "9845321670",
+      "id": 1
+    },
+    {
+      "email": "priya@gmail.com",
+      "password": "$2a$10$JXRY/yFHK4oXeKODqFjLMO.J07/CJQ7LcSM/AHvO.MtMEWyjPQ7ca",
+      "name": "priya",
+      "mobile": "9876543210",
+      "id": 2
+    },
+    {
+      "email": "hema@gmail.com",
+      "password": "$2a$10$IMkf6u4r/00k5inv70PkTOWeqS4x0nUvEzgQLONNHeisK9nOwl6DC",
+      "name": "hema",
+      "mobile": "9845324671",
+      "id": 3
+    },
+    {
+      "email": "abc@gmail.com",
+      "password": "$2a$10$LdTXIuKB.LvWDkdPeQVn.u83AeJ2InZIB7ezFxsjg8GGAe3bFrf3i",
+      "name": "abc",
+      "mobile": "7565033412",
+      "id": 4
+    },
+    {
+      "email": "xyz@gmail.com",
+      "password": "$2a$10$05Lmp.1rDn.Z5pCUXAKdAO57jY.hv3.yxShFYmTsM7Kn11BGjp3gq",
+      "name": "xyz",
+      "mobile": "7845602219",
+      "id": 5
+    },
+    {
+      "email": "sri@gmail.com",
+      "password": "$2a$10$FcBWUZuo5EOHqEQY746RUuLo82JXRI0Bxysuk3EcKPfLKOPnnBIPC",
+      "name": "sri",
+      "mobile": "8765921340",
+      "id": 6
+    },
+    {
+      "email": "dudu@gmail.com",
+      "password": "$2a$10$lZUvTzQZn/Nqrm7ZYw1NWO5mZhzxjKR0./kzEuPZyvhPmPu9ODXWu",
+      "name": "dudu",
+      "mobile": "9845602113",
+      "id": 7
+    },
+    {
+      "email": "ram@gmail.com",
+      "password": "$2a$10$YbcWtngUZgXYP9MT6HZNgeJDTbYNbChzU323HViFKCvsJvP0PaM7m",
+      "name": "ram",
+      "mobile": "9845203145",
+      "id": 8
+    }
+  ],
   "categories": [
     {
       "id": 1,
@@ -212,6 +269,252 @@
       "image": "https://plus.unsplash.com/premium_photo-1755994149324-e96cef9c74de?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
     }
   ],
-  "cart": [],
-  "orders": []
+  "cart": [
+    {
+      "userId": 1,
+      "productId": 2,
+      "name": "Canvas Sneakers",
+      "price": 573,
+      "image": "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+      "quantity": 1,
+      "id": 1
+    },
+    {
+      "userId": 1,
+      "productId": 4,
+      "name": "Trekking Boots",
+      "price": 847,
+      "image": "https://images.unsplash.com/photo-1575987116913-e96e7d490b8a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+      "quantity": 2,
+      "id": 2
+    },
+    {
+      "userId": 4,
+      "productId": 14,
+      "name": "Sports Cap",
+      "price": 2217,
+      "image": "https://images.unsplash.com/photo-1521369909029-2afed882baee?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+      "quantity": 1,
+      "id": 3
+    }
+  ],
+  "orders": [
+    {
+      "userId": 4,
+      "items": [
+        {
+          "productId": 7,
+          "name": "Cotton T-Shirt",
+          "price": 1258,
+          "image": "https://plus.unsplash.com/premium_photo-1718913931807-4da5b5dd27fa?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+          "quantity": 2
+        }
+      ],
+      "total": 2516,
+      "address": {
+        "fullName": "mounika",
+        "phone": "7207003341",
+        "addressLine": "hyderabad",
+        "city": "hyderabad",
+        "pincode": "500001"
+      },
+      "createdAt": "2026-11-30T07:55:53.569Z",
+      "id": 1,
+      "status": "cancelled"
+    },
+    {
+      "userId": 4,
+      "items": [
+        {
+          "productId": 2,
+          "name": "Canvas Sneakers",
+          "price": 573,
+          "image": "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+          "quantity": 3
+        }
+      ],
+      "total": 1719,
+      "address": {
+        "fullName": "mouni",
+        "phone": "7207003341",
+        "addressLine": "hyderabad",
+        "city": "hyderabad",
+        "pincode": "500001"
+      },
+      "createdAt": "2026-12-01T03:58:02.377Z",
+      "id": 2,
+      "status": "cancelled"
+    },
+    {
+      "userId": 4,
+      "items": [
+        {
+          "productId": 15,
+          "name": "Canvas Backpack",
+          "price": 2354,
+          "image": "https://plus.unsplash.com/premium_photo-1723649902661-216596f2ac1a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+          "quantity": 1
+        }
+      ],
+      "total": 2354,
+      "address": {
+        "fullName": "mouni",
+        "phone": "9876543210",
+        "addressLine": "ameerpet",
+        "city": "hyderabad",
+        "pincode": "500001"
+      },
+      "createdAt": "2026-12-01T09:19:09.380Z",
+      "id": 3
+    },
+    {
+      "userId": 5,
+      "items": [
+        {
+          "productId": 8,
+          "name": "Denim Jacket",
+          "price": 1395,
+          "image": "https://images.unsplash.com/photo-1543076447-215ad9ba6923?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+          "quantity": 1
+        },
+        {
+          "productId": 2,
+          "name": "Canvas Sneakers",
+          "price": 573,
+          "image": "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+          "quantity": 1
+        }
+      ],
+      "total": 1968,
+      "address": {
+        "fullName": "rtyui",
+        "phone": "9845670124",
+        "addressLine": "ammerpet",
+        "city": "hyderabad",
+        "pincode": "500001"
+      },
+      "createdAt": "2026-12-01T10:48:18.902Z",
+      "id": 4
+    },
+    {
+      "userId": 6,
+      "items": [
+        {
+          "productId": 2,
+          "name": "Canvas Sneakers",
+          "price": 573,
+          "image": "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+          "quantity": 1
+        }
+      ],
+      "total": 573,
+      "address": {
+        "fullName": "sri",
+        "phone": "9845607112",
+        "addressLine": "ameerpet",
+        "city": "hyderabad",
+        "pincode": "500001"
+      },
+      "createdAt": "2026-12-01T11:31:31.447Z",
+      "id": 5,
+      "status": "cancelled"
+    },
+    {
+      "userId": 8,
+      "items": [
+        {
+          "productId": 2,
+          "name": "Canvas Sneakers",
+          "price": 573,
+          "image": "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+          "quantity": 1
+        }
+      ],
+      "total": 573,
+      "address": {
+        "fullName": "ram",
+        "phone": "8743216899",
+        "addressLine": "ameerpet",
+        "city": "hyderabad",
+        "pincode": "500001"
+      },
+      "createdAt": "2026-12-01T13:13:22.721Z",
+      "id": 6,
+      "status": "cancelled"
+    }
+  ],
+  "wishlist": [
+    {
+      "userId": 4,
+      "productId": 2,
+      "name": "Canvas Sneakers",
+      "price": 573,
+      "image": "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+      "id": 1
+    },
+    {
+      "userId": 4,
+      "productId": 3,
+      "name": "Leather Loafers",
+      "price": 710,
+      "image": "https://images.unsplash.com/photo-1615979474401-8a6a344de5bd?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+      "id": 2
+    },
+    {
+      "userId": 4,
+      "productId": 4,
+      "name": "Trekking Boots",
+      "price": 847,
+      "image": "https://images.unsplash.com/photo-1575987116913-e96e7d490b8a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+      "id": 3
+    },
+    {
+      "userId": 4,
+      "productId": 11,
+      "name": "Formal Shirt",
+      "price": 1806,
+      "image": "https://images.unsplash.com/photo-1602810316693-3667c854239a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+      "id": 4
+    },
+    {
+      "userId": 5,
+      "productId": 1,
+      "name": "Running Shoes",
+      "price": 436,
+      "image": "https://images.unsplash.com/photo-1768225286074-9039931bb9d3?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+      "id": 5
+    },
+    {
+      "userId": 6,
+      "productId": 2,
+      "name": "Canvas Sneakers",
+      "price": 573,
+      "image": "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+      "id": 6
+    },
+    {
+      "userId": 6,
+      "productId": 3,
+      "name": "Leather Loafers",
+      "price": 710,
+      "image": "https://images.unsplash.com/photo-1615979474401-8a6a344de5bd?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+      "id": 7
+    },
+    {
+      "userId": 6,
+      "productId": 4,
+      "name": "Trekking Boots",
+      "price": 847,
+      "image": "https://images.unsplash.com/photo-1575987116913-e96e7d490b8a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+      "id": 8
+    },
+    {
+      "userId": 8,
+      "productId": 2,
+      "name": "Canvas Sneakers",
+      "price": 573,
+      "image": "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+      "id": 9
+    }
+  ]
 }
