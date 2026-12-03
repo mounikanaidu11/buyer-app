@@ -3,15 +3,20 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
- "scripts": {
-  "start": "json-server db.json -m ./node_modules/json-server-auth --routes routes.json --port 3000"
+  "scripts": {
+    "start": "json-server db.json -m ./node_modules/json-server-auth --routes routes.json --port 3000",
+    "otp" : "node otp-server.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
     "json-server": "^0.17.4",
-    "json-server-auth": "^2.1.0"
+    "json-server-auth": "^2.1.0",
+    "nodemailer": "^10.6.3"
   }
 }
