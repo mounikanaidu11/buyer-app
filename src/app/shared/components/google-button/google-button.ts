@@ -43,6 +43,7 @@ export class GoogleButton {
   }
 
   private handle(credential: string): void {
+    console.log('google token received');
     this.error.set('');
     this.auth.loginWithGoogle(credential).subscribe({
       next: () => {
