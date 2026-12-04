@@ -20,6 +20,9 @@
         <app-password-input [control]="form.controls.password" inputId="password" />
         <app-field-error [control]="form.controls.password" label="Password" />
       </div>
+      <div class="text-right">
+        <a routerLink="/auth/forgot-password" class="text-sm underline">Forgot password?</a>
+      </div>
 
       @if (serverError()) {
         <p class="text-sm text-red-600">{{ serverError() }}</p>

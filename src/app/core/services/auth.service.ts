@@ -90,4 +90,11 @@ export class AuthService {
       return null;
     }
   }
+  sendOtp(email: string): Observable<unknown> {
+  return this.http.post(`${environment.otpUrl}/otp/send`, { email });
+  }
+
+  verifyOtp(email: string, code: string): Observable<AuthResponse> {
+  return this.http.post<{ email: string; password: string }>(`${environment.otpUrl}/otp/verify`, { email, code }).pipe(switchMap(cred => this.login({ email: cred.email, password: cred.password })));
+  }
 }
