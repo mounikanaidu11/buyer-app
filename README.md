@@ -54,7 +54,7 @@ Done:
 - [x] Task 8: Error handling, loading, responsive design
 - [x] Task 9: cancel order,pagination,wishlist
 - [x] Task 10: Login with Google
-
+- [x] Task 11: Login with email and OTP
 Not done:
-- [ ] Task 11: Login with email and OTP
+
 - [ ] Task 12:Google Authentication
