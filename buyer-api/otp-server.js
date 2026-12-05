@@ -1,3 +1,4 @@
+const jwt = require('jsonwebtoken');
 require('dotenv').config();
 const express = require('express');
 const cors = require('cors');
@@ -66,13 +67,12 @@ app.post('/otp/verify', async (req, res) => {
 
   try {
     const user = await findUser(email);
-    const password = `T!${crypto.randomBytes(8).toString('hex')}aA1`;
-    await fetch(`${API}/users/${user.id}`, {
-      method: 'PATCH',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ password })
+    const accessToken = jwt.sign({ email: user.email }, process.env.JWT_SECRET_KEY, {
+      expiresIn: '1h',
+      subject: String(user.id)
     });
-    res.json({ email, password });
+    const { password, ...safeUser } = user;
+    res.json({ accessToken, user: safeUser });
   } catch (err) {
     res.status(500).json({ message: 'Could not complete sign-in' });
   }

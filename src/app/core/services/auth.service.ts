@@ -95,6 +95,8 @@ export class AuthService {
   }
 
   verifyOtp(email: string, code: string): Observable<AuthResponse> {
-  return this.http.post<{ email: string; password: string }>(`${environment.otpUrl}/otp/verify`, { email, code }).pipe(switchMap(cred => this.login({ email: cred.email, password: cred.password })));
-  }
+  return this.http
+    .post<AuthResponse>(`${environment.otpUrl}/otp/verify`, { email, code })
+    .pipe(tap(res => this.saveSession(res)));
+}
 }
