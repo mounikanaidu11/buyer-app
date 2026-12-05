@@ -1,11 +1,11 @@
 import { Component, inject, signal } from '@angular/core';
 import { FormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';
 import { AuthService } from '../../../core/services/auth.service';
-import { Router } from '@angular/router';
+import { Router, RouterLink } from '@angular/router';
 import { FieldError } from '../../../shared/components/field-error/field-error';
 
 @Component({
-  imports: [FieldError,ReactiveFormsModule],
+  imports: [FieldError,ReactiveFormsModule,RouterLink],
   selector: 'app-forgot-password',
   styleUrl: './forgot-password.scss',
   templateUrl: './forgot-password.html',
